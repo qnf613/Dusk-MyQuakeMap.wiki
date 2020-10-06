@@ -1,2 +1,3 @@
 # About Dusk
-* The "Dusk" will provide a level where up to four people can enjoy a brutal and intense deathmatch in Quake. This level will place a variety of competitive factors and routes that can be understood at a glance rather than complex topographical features to focus more on combat. I hope the players can learn about levels easily and quickly and continue to fight constantly.
+
+* The "Dusk" will provide a battlefield where up to four people can enjoy a brutal and intense deathmatch in Quake. This level will place a variety of competitive factors and routes that can be understood at a glance rather than complex topographical features to focus more on combat. I hope the players can learn about levels easily and quickly and continue to fight constantly.

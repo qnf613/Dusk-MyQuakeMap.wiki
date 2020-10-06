@@ -1,1 +1,14 @@
-aa
+## 2020-10-04] the first step toward the Dusk
+
+First, I thought about what level could be an interesting death-match battlefield before I started producing this level. I think what would be interesting whether to include a complex but strategic location or a structure that simple but generate endless engagement. In the process, I recalled the goals of my level again which is two to four players' death-matches, so it would be significantly loose or boring if the levels were too wide or complex. 
+
+I made a list of several factors for that:
+
+* The big frame of the map is a circular structure.
+* Players will be respawned from eight random spawns.
+* Each route will connect two facing spawns.
+* There will be pick-up items in the middle of each route.
+
+## 2020-10-0] first design plan for the Dusk
+
+The brief plan of the Dusk has been updated, check it here ➡️ [2D top-down](https://github.com/qnf613/Dusk-MyQuakeMap/wiki/2D-top-down-map)

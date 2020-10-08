@@ -13,3 +13,4 @@ I made a list of several factors for that:
 
 The brief plan of the Dusk has been updated, check it here ➡️ [2D top-down](https://github.com/qnf613/Dusk-MyQuakeMap/wiki/2D-top-down-map)
 
+![Thumnail](https://user-images.githubusercontent.com/57201883/95404743-7b095000-08db-11eb-8fef-a1a080a899f1.PNG)

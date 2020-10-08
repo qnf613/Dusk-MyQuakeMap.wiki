@@ -12,4 +12,6 @@ I made a list of several factors for that:
 ## 2020-10-0] first design plan for the Dusk
 
 The brief plan of the Dusk has been updated, check it here ➡️ [2D top-down](https://github.com/qnf613/Dusk-MyQuakeMap/wiki/2D-top-down-map)
-![](https://drive.google.com/file/d/1zq7El-pU9rdUlayRsFvE2IT7WNJSfPB9/view?usp=sharing)
+![<img src="Thumnail.png" alt="error">](https://drive.google.com/file/d/1zq7El-pU9rdUlayRsFvE2IT7WNJSfPB9/view?usp=sharing)
+
+![<img src="pancakes.png" alt="asd">]

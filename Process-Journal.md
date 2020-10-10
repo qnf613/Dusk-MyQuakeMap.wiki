@@ -9,7 +9,7 @@ I made a list of several factors for that:
 * Each route will connect two facing spawns.
 * There will be pick-up items in the middle of each route.
 
-## 2020-10-0] first design plan for the Dusk
+## 2020-10-07] first design plan for the Dusk
 
 The brief plan of the Dusk has been updated, check it here ➡️ [2D top-down](https://github.com/qnf613/Dusk-MyQuakeMap/wiki/2D-top-down-map)
 

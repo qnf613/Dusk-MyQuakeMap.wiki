@@ -16,3 +16,7 @@ The brief plan of the Dusk has been updated, check it here ➡️ [2D top-down](
 (blew image is the thumbnail of the picture of 1~1.5F) 
 
 ![Thumnail](https://user-images.githubusercontent.com/57201883/95404743-7b095000-08db-11eb-8fef-a1a080a899f1.PNG)
+
+
+## 2020-10-09] The base frame of the Dusk has been made
+

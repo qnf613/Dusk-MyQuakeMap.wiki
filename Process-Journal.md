@@ -1,6 +1,6 @@
 ## 2020-10-04] the first step toward the Dusk
 
-First, I thought about what level could be an interesting death-match battlefield before I started producing this level. I think what would be interesting whether to include a complex but strategic location or a structure that simple but generate endless engagement. In the process, I recalled the goals of my level again which is two to four players' death-matches, so it would be significantly loose or boring if the levels were too wide or complex. 
+First, I thought about how level could be an interesting death-match battlefield before I started producing this level. I think what would be interesting whether to include a complex but strategic location or a structure that simple but generate endless engagement. In the process, I recalled the goals of my level, which is two to four players' death-matches. I conclude that, if the level were too wide or complex, it would be significantly loose or boring to play death-match with that level. 
 
 I made a list of several factors for that:
 
@@ -37,3 +37,5 @@ As I mentioned at the end of the post yesterday, the level was too simple, so I 
 ## 2020-10-12] The last step in the gray box before the playtest
 
 To be honest, the structure of the map was so simple that it was not difficult to implement it. It just took a lot of time to fill in the gaps between the walls and the stairs... Anyway, the structure of the level, the location of pick-up items, and the location of the death-match spawn for players, etc. I think all I can do at the gray box stage is complete. All I have left is playtests with other people.
+
+* portals are not implemented because I need to learn more about it yet. It will be added as sooner as possible.

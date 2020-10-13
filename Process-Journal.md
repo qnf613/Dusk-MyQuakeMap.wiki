@@ -13,9 +13,9 @@ I made a list of several factors for that:
 
 The brief plan of the Dusk has been updated, check it here ➡️ [2D top-down](https://github.com/qnf613/Dusk-MyQuakeMap/wiki/2D-top-down-map)
 
-(blew image is the thumbnail of the picture of 1~1.5F) 
+(blew image is the thumbnail of the updated(10/12/2020) top-down image) 
 
-![Thumnail](https://user-images.githubusercontent.com/57201883/95404743-7b095000-08db-11eb-8fef-a1a080a899f1.PNG)
+![thumnail](https://user-images.githubusercontent.com/57201883/95920646-631b4b80-0d75-11eb-8025-0e1d2c810ef7.PNG)
 
 
 ## 2020-10-09] The base frame of the Dusk has been made
@@ -23,3 +23,9 @@ The brief plan of the Dusk has been updated, check it here ➡️ [2D top-down](
 ![progress1](https://user-images.githubusercontent.com/57201883/95663315-dddd3000-0b03-11eb-9e7f-1ed0dee0f409.PNG)
 
 The first and most basic framework of Dusk was implemented in the form of a gray box. For now, there are simple versions of spawns, each floor that will be a battlefield, and stairs that connect them. The map is not that big because I want players to fight endlessly rather than wasting time searching for each other (to specific, there are only up to 4 players). But the map is so simple that I'm worried it might hurt the players' interest, so I think I'll change it later.
+
+## 2020-10-10] The formation of walls to give the impression of a room
+
+![progress2](https://user-images.githubusercontent.com/57201883/95920584-4717aa00-0d75-11eb-99ec-11d92bfef3ab.PNG)
+
+I tried to add walls to the frame made earlier to give the impression that each spawn and central area are connected but different spaces.

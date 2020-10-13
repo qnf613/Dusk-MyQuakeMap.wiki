@@ -29,3 +29,7 @@ The first and most basic framework of Dusk was implemented in the form of a gray
 ![progress2](https://user-images.githubusercontent.com/57201883/95920584-4717aa00-0d75-11eb-99ec-11d92bfef3ab.PNG)
 
 I tried to add walls to the frame made earlier to give the impression that each spawn and central area are connected but different spaces.
+
+![progress2-2](https://user-images.githubusercontent.com/57201883/95921301-a88c4880-0d76-11eb-9ffc-196a7dc17f1c.PNG)
+
+As I mentioned at the end of the post yesterday, the level was too simple, so I revised the plan a little bit on the first floor. The first floor now has lava, the pick-up gun on the second-floor has been set up as a rocket launcher to push enemies into the lava, and the pick-up on the first-floor has been changed to an additional rocket to encourage such knock-back plays. I haven't tried the playtest yet, but if the rocket's power is too strong, I'll change it again.

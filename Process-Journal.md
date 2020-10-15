@@ -36,6 +36,10 @@ As I mentioned at the end of the journal yesterday, the level was too simple, so
 
 ## 2020-10-12] The last step in the gray box before the playtest
 
-To be honest, the structure of the map was so simple that it was not difficult to implement it. It just took a lot of time to fill in the gaps between the walls and the stairs... Anyway, the structure of the level, the location of pick-up items, and the location of the 'death-match spawn' for players, etc., I think all I can do at the gray box stage is complete. Here is the link to the walkthrough video of the Dusk. All I have left is playtests with other people.
+To be honest, the structure of the map was so simple that it was not difficult to implement it. It just took a lot of time to fill in the gaps between the walls and the stairs... Anyway, the structure of the level, the location of pick-up items, and the location of the 'death-match spawn' for players, etc., I think all I can do at the gray box stage is complete. All I have left is playtests with other people.
+* Portals are not implemented yet because I need to learn more about it. It will be added as sooner as possible.
 
-* portals are not implemented because I need to learn more about it yet. It will be added as sooner as possible.
+## 2020-10-14] Walkthrough video uploaded
+
+* Click the image to go to the walkthrough video of the Dusk
+[![thum](https://user-images.githubusercontent.com/57201883/96067515-83bfd000-0e5f-11eb-9be6-f57f1c038251.PNG)](https://youtu.be/iKJjDsYGjno)

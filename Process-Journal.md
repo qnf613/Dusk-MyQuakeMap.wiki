@@ -71,10 +71,14 @@ Is it because the level is too small? The two playtesters answered that they had
 ![feed8](https://user-images.githubusercontent.com/57201883/96398559-c5b78180-1191-11eb-9111-a9cc2f4b6dab.PNG)
 
 There were many problems with pick-up items. Playtesters understand why each pickup exists in the center of each floor, but two of them do not seem to understand the strategic meaning of each pickup. I can understand why the rocket launcher was more powerful than I thought it. Because of that, most battles occurred only on the second floor, and additional ammunition or recovery items did not have much meaning as the level of tempo was too fast.
-![feed1](https://user-images.githubusercontent.com/57201883/96398539-bc2e1980-1191-11eb-85de-4c56d5838b24.PNG)
-![feed2](https://user-images.githubusercontent.com/57201883/96398544-bdf7dd00-1191-11eb-852d-ea5f309cfbe3.PNG)
-![feed9](https://user-images.githubusercontent.com/57201883/96398560-c5b78180-1191-11eb-95d8-7dbd77c68d54.PNG)
 
+(Complains about roket launcher)
+![roket1](https://user-images.githubusercontent.com/57201883/96500503-9bf36e80-1214-11eb-9600-244623a6616f.PNG)
+![roket2](https://user-images.githubusercontent.com/57201883/96500504-9c8c0500-1214-11eb-8260-63b21d164f2b.PNG)
+
+The feedback-based modification plan is as follows:
+* Create a cover at the spawns - to prevent death as soon as the player re-spawned, although it will not be helpful if players are re-spawned at the same place.
+* Pickup changes - ~~the most problematic rocket launcher changes (other general guns? or weapons that can push the enemy away?)~~, reinforce recovery item, and ammo item to armor item (because players never used all of the ammo before they died). Update 10-19-20) due to the armor item added, the rocket launcher will remain but will move to the 1st floor.
 
 
 ## 2020-10-18]

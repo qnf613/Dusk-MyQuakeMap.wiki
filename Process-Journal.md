@@ -77,8 +77,7 @@ There were many problems with pick-up items. Playtesters understand why each pic
 ![roket2](https://user-images.githubusercontent.com/57201883/96500504-9c8c0500-1214-11eb-8260-63b21d164f2b.PNG)
 
 The feedback-based modification plan is as follows:
-* Create a cover at the spawns - to prevent death as soon as the player re-spawned, although it will not be helpful if players are re-spawned at the same place.
-* Pickup changes - ~~the most problematic rocket launcher changes (other general guns? or weapons that can push the enemy away?)~~, reinforce recovery item, and ammo item to armor item (because players never used all of the ammo before they died). Update 10-19-20) due to the armor item added, the rocket launcher will remain but will move to the 1st floor.
-
+* ~~Create a cover at the spawns - to prevent death as soon as the player re-spawned, although it will not be helpful if players are re-spawned at the same place.~~
+* Pickup changes - ~~the most problematic rocket launcher changes (other general guns? or weapons that can push the enemy away?)~~, reinforce healing item, and ammo item to another healing item (because players never used all of the ammo before they died). Update 10-19-20) Decide to place the armor item on each spawn to keep the fun of rocket launcher and prevent the player from dying immediately after re-spawn.
 
 ## 2020-10-18]

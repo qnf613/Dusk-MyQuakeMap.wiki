@@ -49,11 +49,11 @@ To be honest, the structure of the map was so simple that it was not difficult t
 
 After the end of the gray box phase, I tested my level with three playtesters, and then I asked them to answer a form that could evaluate the level. 
 
-The overall enjoyment of the level was evaluated like this.
+Start with the overall enjoyment of the level, which evaluated like this.
 
 ![feed3](https://user-images.githubusercontent.com/57201883/96398546-bf290a00-1191-11eb-9db1-9f2b8cc2b5a8.PNG)
 
-I think my level got a good score overall with two high scores and one average score. Let's get in deep.
+I think my level got a good overall score with two high scores and one average score. Let's get in deep.
 
 First of all, I'd like to talk about things that went well as I intended. Looking at these images, I think the easy, fast, and endless battles that I wanted to provide to the players were clearly conveyed.
 
@@ -61,13 +61,18 @@ First of all, I'd like to talk about things that went well as I intended. Lookin
 ![feed5](https://user-images.githubusercontent.com/57201883/96398549-c18b6400-1191-11eb-99cf-ca638739ee55.PNG)
 ![feed7](https://user-images.githubusercontent.com/57201883/96398558-c51eeb00-1191-11eb-8638-71d0350662f6.PNG)
 
+The level itself is small and simple, so players don't seem to find it difficult to learn about the level.
+
+Next, this time, let's look at the unexpected responses one by one.
+
+![feed6](https://user-images.githubusercontent.com/57201883/96398557-c51eeb00-1191-11eb-938b-454b70a47c90.PNG)
+
+Is it because the level is too small? The two playtesters answered that they had too much experience of dying right after they spawn. It's true that I wanted the players to come back quickly, but I think it was way too fast.
+![feed8](https://user-images.githubusercontent.com/57201883/96398559-c5b78180-1191-11eb-9111-a9cc2f4b6dab.PNG)
+
+There were many problems with pick-up items. Playtesters understand why each pickup exists in the center of each floor, but two of them do not seem to understand the strategic meaning of each pickup. I can understand why the rocket launcher was more powerful than I thought it. Because of that, most battles occurred only on the second floor, and additional ammunition or recovery items did not have much meaning as the level of tempo was too fast.
 ![feed1](https://user-images.githubusercontent.com/57201883/96398539-bc2e1980-1191-11eb-85de-4c56d5838b24.PNG)
 ![feed2](https://user-images.githubusercontent.com/57201883/96398544-bdf7dd00-1191-11eb-852d-ea5f309cfbe3.PNG)
-![feed4](https://user-images.githubusercontent.com/57201883/96398548-c05a3700-1191-11eb-9732-d936682c3bc1.PNG)
-![feed5](https://user-images.githubusercontent.com/57201883/96398549-c18b6400-1191-11eb-99cf-ca638739ee55.PNG)
-![feed6](https://user-images.githubusercontent.com/57201883/96398557-c51eeb00-1191-11eb-938b-454b70a47c90.PNG)
-![feed7](https://user-images.githubusercontent.com/57201883/96398558-c51eeb00-1191-11eb-8638-71d0350662f6.PNG)
-![feed8](https://user-images.githubusercontent.com/57201883/96398559-c5b78180-1191-11eb-9111-a9cc2f4b6dab.PNG)
 ![feed9](https://user-images.githubusercontent.com/57201883/96398560-c5b78180-1191-11eb-95d8-7dbd77c68d54.PNG)
 
 

@@ -43,3 +43,9 @@ To be honest, the structure of the map was so simple that it was not difficult t
 
 * Click the image to go to the walkthrough video of the Dusk
 [![thum](https://user-images.githubusercontent.com/57201883/96067515-83bfd000-0e5f-11eb-9be6-f57f1c038251.PNG)](https://youtu.be/iKJjDsYGjno)
+
+## 2020-10-16] Playtest feedbacks
+
+After the end of the gray box phase, I tested my level with three playtesters, and then I asked them to answer a form that could evaluate the level.
+
+## 2020-10-18]

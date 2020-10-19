@@ -77,8 +77,35 @@ There were many problems with pick-up items. Playtesters understand why each pic
 ![roket2](https://user-images.githubusercontent.com/57201883/96500504-9c8c0500-1214-11eb-8260-63b21d164f2b.PNG)
 
 The feedback-based modification plan is as follows:
-* ~~Create a cover at the spawns - to prevent death as soon as the player re-spawned, although it will not be helpful if players are re-spawned at the same place.~~ Update 10-19-20) Adding a cover can guarantee a safer re-spawn, but paradoxically, it can't make a big difference because play can't see another player hiding behind the cover, so the plan has been scrapped.
-* Pickup changes - ~~the most problematic rocket launcher changes (other general guns? or weapons that can push the enemy away?), reinforce healing item, and ammo item to another healing item (because players never used all of the ammo before they died).~~ Update 10-19-20) Decide to place the armor item on each spawn to keep the fun of rocket launcher and prevent the player from dying immediately after re-spawn. Also, due to the armor item added, the ammo items are added more.
+* ~~Create a cover at the spawns - to prevent death as soon as the player re-spawned, although it will not be helpful if players are re-spawned at the same place.~~ Update 10-18-20) Adding a cover can guarantee a safer re-spawn, but paradoxically, it can't make a big difference because play can't see another player hiding behind the cover, so the plan has been scrapped.
+* Pickup changes - ~~the most problematic rocket launcher changes (other general guns? or weapons that can push the enemy away?), reinforce healing item, and ammo item to another healing item (because players never used all of the ammo before they died).~~ Update 10-18-20) Decide to place the armor item on each spawn to keep the fun of rocket launcher and prevent it as possible as the player from dying immediately after re-spawn. Also, due to the armor item added, the ammo items are added more.
 
-## 2020-10-18] Start the changes
-Before
+## 2020-10-19] Change according to plan
+**Before**
+* Spawn
+
+![before1](https://user-images.githubusercontent.com/57201883/96515585-33fc5280-122b-11eb-9699-c7e3c3863ad8.PNG)
+
+* 1F
+![before3](https://user-images.githubusercontent.com/57201883/96515591-3494e900-122b-11eb-956d-da0ab59bc20a.PNG)
+
+* 2F
+![before4](https://user-images.githubusercontent.com/57201883/96515569-32328f00-122b-11eb-9fce-bb78b541f2a6.PNG)
+
+* 3F
+![before2](https://user-images.githubusercontent.com/57201883/96515590-3494e900-122b-11eb-8e69-a8fe20f6ed1e.PNG)
+
+**After**
+* Spawn
+![after1](https://user-images.githubusercontent.com/57201883/96515575-32328f00-122b-11eb-9792-d83e39b01f65.PNG)
+
+* 1F
+![after3](https://user-images.githubusercontent.com/57201883/96515580-3363bc00-122b-11eb-9963-c5c9e97aac6e.PNG)
+
+* 2F
+![after4](https://user-images.githubusercontent.com/57201883/96515583-3363bc00-122b-11eb-9745-2249b7cd9898.PNG)
+
+* 3F
+![after2](https://user-images.githubusercontent.com/57201883/96515579-32cb2580-122b-11eb-9e8b-4f9961aa9950.PNG)
+
+## 2020-10-19] Portal added to provide a more colorful battlefield

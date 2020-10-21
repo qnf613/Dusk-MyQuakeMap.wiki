@@ -109,3 +109,6 @@ The feedback-based modification plan is as follows:
 ![after2](https://user-images.githubusercontent.com/57201883/96515579-32cb2580-122b-11eb-9e8b-4f9961aa9950.PNG)
 
 ## 2020-10-19] Portal added to provide a more colorful battlefield
+
+## 2020-10-21] Add some architectural / sculptural details
+

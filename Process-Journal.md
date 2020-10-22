@@ -109,6 +109,24 @@ The feedback-based modification plan is as follows:
 ![after2](https://user-images.githubusercontent.com/57201883/96515579-32cb2580-122b-11eb-9e8b-4f9961aa9950.PNG)
 
 ## 2020-10-19] Portal added to provide a more colorful battlefield
+Two pairs of portals (total 4) that connect the first and third floors were added. Now players can skip the second floor, the most chaotic battlefield, and move faster between the first and third floors.
+
+![portal](https://user-images.githubusercontent.com/57201883/96811990-aca50f80-13e1-11eb-9049-2901896f14bc.PNG)
 
 ## 2020-10-21] Add some architectural / sculptural details
+This time we added elements that do not directly affect gameplay but add elements that add visual interest: architectural/sculptural details. 
 
+* The portal has changed from a simple square to an arched structure.
+![partalAfter](https://user-images.githubusercontent.com/57201883/96811982-ac0c7900-13e1-11eb-895a-20a1c23a5567.PNG)
+
+* I added a window with bars to each spawn so that the player can see the skybox through it and make them feel they are in a colosseum (the battlefield of gladiators).
+
+**Before**
+
+![spawnBefore](https://user-images.githubusercontent.com/57201883/96812010-ae6ed300-13e1-11eb-9ab5-9fa5619c8306.PNG)
+
+**After**
+
+![spawnAfter](https://user-images.githubusercontent.com/57201883/96811997-ad3da600-13e1-11eb-9bef-93a68522113f.PNG)
+
+There are only these two details at the moment but I plan to add more details when I working on the texture later.

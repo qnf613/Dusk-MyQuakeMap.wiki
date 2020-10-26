@@ -130,3 +130,9 @@ This time we added elements that do not directly affect gameplay but add element
 ![spawnAfter](https://user-images.githubusercontent.com/57201883/96811997-ad3da600-13e1-11eb-9bef-93a68522113f.PNG)
 
 There are only these two details at the moment but I plan to add more details when I working on the texture later.
+
+## 2020-10-23] The second playtest
+
+## 2020-10-25] Applying texture and light
+
+## 2020-10-26] Walkthrough video for the final version

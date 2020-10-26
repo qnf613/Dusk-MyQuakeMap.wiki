@@ -177,7 +177,16 @@ The feedback-based modification plan is as follows:
 ## 2020-10-25] Applying texture and light
 Modifications have also been applied, and now it is the application of textures and light, the final phase of level design.
 
+Overall, the level was decorated using brick-ish textures.
 
+![tadah](https://user-images.githubusercontent.com/57201883/97233846-acc05900-17ad-11eb-8d06-01d3890a449b.PNG)
 
+I just ruled out the torch. Because on some walls, no matter how high the grid setting is, I was able to place the torch on the air only, not on the wall.
+
+![sky](https://user-images.githubusercontent.com/57201883/97233942-d8dbda00-17ad-11eb-9746-9907119f4b64.PNG)
+
+(Look at this bloody sky!)
+
+More details can be found in the upcoming Walkthrough video.
 
 ## 2020-10-27] Walkthrough video for the final version

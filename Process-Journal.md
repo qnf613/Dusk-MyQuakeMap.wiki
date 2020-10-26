@@ -54,28 +54,30 @@ Start with the overall enjoyment of the level, which evaluated like this.
 ![feed3](https://user-images.githubusercontent.com/57201883/96398546-bf290a00-1191-11eb-9db1-9f2b8cc2b5a8.PNG)
 
 I think my level got a good overall score with two high scores and one average score. Let's get in deep.
-
+# 
 First of all, I'd like to talk about things that went well as I intended. Looking at these images, I think the easy, fast, and endless battles that I wanted to provide to the players were clearly conveyed.
 
 ![feed4](https://user-images.githubusercontent.com/57201883/96398548-c05a3700-1191-11eb-9732-d936682c3bc1.PNG)
 ![feed5](https://user-images.githubusercontent.com/57201883/96398549-c18b6400-1191-11eb-99cf-ca638739ee55.PNG)
 ![feed7](https://user-images.githubusercontent.com/57201883/96398558-c51eeb00-1191-11eb-8638-71d0350662f6.PNG)
 
-The level itself is small and simple, so players don't seem to find it difficult to learn about the level.
-
+The level itself is small and simple, so players were not felt difficult to learn about the level.
+# 
 Next, this time, let's look at the unexpected responses one by one.
 
 ![feed6](https://user-images.githubusercontent.com/57201883/96398557-c51eeb00-1191-11eb-938b-454b70a47c90.PNG)
 
 Is it because the level is too small? The two playtesters answered that they had too much experience of dying right after they spawn. It's true that I wanted the players to come back quickly, but I think it was way too fast.
+# 
 ![feed8](https://user-images.githubusercontent.com/57201883/96398559-c5b78180-1191-11eb-9111-a9cc2f4b6dab.PNG)
 
 There were many problems with pick-up items. Playtesters understand why each pickup exists in the center of each floor, but two of them do not seem to understand the strategic meaning of each pickup. I can understand why the rocket launcher was more powerful than I thought it. Because of that, most battles occurred only on the second floor, and additional ammunition or recovery items did not have much meaning as the level of tempo was too fast.
-
+# 
 (Complains about roket launcher)
 ![roket1](https://user-images.githubusercontent.com/57201883/96500503-9bf36e80-1214-11eb-9600-244623a6616f.PNG)
-![roket2](https://user-images.githubusercontent.com/57201883/96500504-9c8c0500-1214-11eb-8260-63b21d164f2b.PNG)
 
+![roket2](https://user-images.githubusercontent.com/57201883/96500504-9c8c0500-1214-11eb-8260-63b21d164f2b.PNG)
+# 
 The feedback-based modification plan is as follows:
 * ~~Create a cover at the spawns - to prevent death as soon as the player re-spawned, although it will not be helpful if players are re-spawned at the same place.~~ Update 10-18-20) Adding a cover can guarantee a safer re-spawn, but paradoxically, it can't make a big difference because players can't see another player hiding behind the cover, so the plan has been scrapped.
 * Pickup changes - ~~the most problematic rocket launcher changes (other general guns? or weapons that can push the enemy away?), reinforce healing item, and ammo item to another healing item (because players never used all of the ammo before they died).~~ Update 10-18-20) Decide to place the armor item on each spawn to keep the fun of rocket launcher and prevent it as possible as the player from dying immediately after re-spawn. Also, due to the armor item added, the ammo items are added more.
@@ -135,40 +137,47 @@ There are only these two details at the moment but I plan to add more details wh
 After the addition of architectural/scriptural details and the modification that I learned from the first playtest, I proceeded with another playtest.
 
 Again, let's start with the overall level of enjoyment.
+
 ![3feed](https://user-images.githubusercontent.com/57201883/97129524-18061e80-170d-11eb-9cf3-33115f8bc702.PNG)
 
 The evaluation of overall enjoyment is the same as the last playtest. To be honest, I don't know whether to take this positively or not.
-
+# 
 My intent doesn't get ruined even I changed some part of the level.
 ![4feed](https://user-images.githubusercontent.com/57201883/97129525-18061e80-170d-11eb-8ca4-c7355ee361c8.PNG)
 ![5feed](https://user-images.githubusercontent.com/57201883/97129527-189eb500-170d-11eb-816a-abeb1392d65e.PNG)
 ![7feed](https://user-images.githubusercontent.com/57201883/97129529-189eb500-170d-11eb-9341-def2ec222b37.PNG)
 
 The difficulty of the level seems to have increased a little, with the addition of a teleporter and pickup changes.
-
-Next is where I cared most about the level. It's about spawn.
+# 
+The next thing is the one I most cared about the level. It's about spawn.
 ![6feed](https://user-images.githubusercontent.com/57201883/97129528-189eb500-170d-11eb-9802-c7b72256a301.PNG)
 
 The average score of 5!!! I think it's the best balance for the purpose of the level which is the deathmatch.
+# 
+Let's talk about the pickup items this time.
 
-Next, Let's talk about the pickup items.
 ![8feed](https://user-images.githubusercontent.com/57201883/97129530-189eb500-170d-11eb-8f76-640d535519a4.PNG)
 
 Previously, two out of 3 testers questioned the meaning of the pick-up item, but this time they answered that they could understand the purpose and meaning of my pick-up items, more clearly.
-
+# 
 Alright, last, let's check up the comments for the second playtest.
+
 ![1feed](https://user-images.githubusercontent.com/57201883/97129519-176d8800-170d-11eb-89ba-a2190e2a1c4f.PNG)
 
 ![2feed](https://user-images.githubusercontent.com/57201883/97129523-18061e80-170d-11eb-90ec-e5b6a8ae861d.PNG)
 
 ![9feed](https://user-images.githubusercontent.com/57201883/97129531-19374b80-170d-11eb-9813-340187d23ea2.PNG)
-
+# 
 The feedback-based modification plan is as follows:
 * Make map a bit larger.
 * Upgrade armor item to yellow armor = to provide little more chance to survive from the explosion.
 * Change rocket launcher to grenade launcher = Since about 90% of the kills were caused by rockets, I learn that the rocket launcher's power is still strong even I add the armor. It is to increase the difficulty of hitting explosive and increase the use of regular shotguns a little more.
-* Consider adding open spaces (such as lava areas on the first floor) on the second and third floors.
+* Consider adding open spaces (such as lava areas on the first floor) on the second and third floors. (I don't think I will do it)
 
 ## 2020-10-25] Applying texture and light
+Modifications have also been applied, and now it is the application of textures and light, the final phase of level design.
 
-## 2020-10-26] Walkthrough video for the final version
+
+
+
+## 2020-10-27] Walkthrough video for the final version

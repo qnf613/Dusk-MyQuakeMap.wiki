@@ -189,4 +189,9 @@ I just ruled out the torch. Because on some walls, no matter how high the grid s
 
 More details can be found in the upcoming Walkthrough video.
 
-## 2020-10-27] Walkthrough video for the final version
+## 2020-10-28] Walkthrough video for the final version & my thoughts
+* Click the image to go to the walkthrough video of the Dusk
+
+[![캡처](https://user-images.githubusercontent.com/57201883/97494636-8d076d00-1934-11eb-947d-ffb50726a30c.PNG)](https://youtu.be/cTA1GSGjweo)
+
+Finally, the Quake Level Design Project has been completed. To be honest, I feel a lot lacking. However, the testers who playtested my level said my level was chaotic and crazy, but it was really fun, so I was able to keep going. Of course, if the average response to this final version is not positive, I will make more corrections. I just hope that through my level, players will enjoy this bloody battlefield. I'll see you later. Thank you for reading it.
